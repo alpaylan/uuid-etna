@@ -4,3 +4,13 @@
 {"ts": "2026-04-20T22:16:46Z", "stage": "discover", "event": "candidate", "hash": "0ed83cf", "subject": "version Max guard on get_version"}
 {"ts": "2026-04-20T22:16:46Z", "stage": "discover", "event": "done", "commits_scanned": 1778, "fix_commits": 3}
 {"ts": "2026-04-20T23:00:00Z", "stage": "atomize", "event": "start", "total_candidates": 3}
+{"ts": "2026-04-20T23:05:00Z", "stage": "atomize", "event": "variant_start", "name": "to_fields_le_byte_swap_0a096d4_1", "hash": "0a096d4", "i": 1, "of": 3}
+{"ts": "2026-04-20T23:05:10Z", "stage": "atomize", "event": "variant_detected", "name": "to_fields_le_byte_swap_0a096d4_1", "i": 1, "of": 3, "injection": "patch"}
+{"ts": "2026-04-20T23:05:20Z", "stage": "atomize", "event": "variant_committed", "name": "to_fields_le_byte_swap_0a096d4_1", "i": 1, "of": 3, "branch": "etna/to_fields_le_byte_swap_0a096d4_1"}
+{"ts": "2026-04-20T23:06:00Z", "stage": "atomize", "event": "variant_start", "name": "v7_random_bytes_order_3af4733_1", "hash": "3af4733", "i": 2, "of": 3}
+{"ts": "2026-04-20T23:06:10Z", "stage": "atomize", "event": "variant_detected", "name": "v7_random_bytes_order_3af4733_1", "i": 2, "of": 3, "injection": "patch"}
+{"ts": "2026-04-20T23:06:20Z", "stage": "atomize", "event": "variant_committed", "name": "v7_random_bytes_order_3af4733_1", "i": 2, "of": 3, "branch": "etna/v7_random_bytes_order_3af4733_1"}
+{"ts": "2026-04-20T23:07:00Z", "stage": "atomize", "event": "variant_start", "name": "version_max_guard_0ed83cf_1", "hash": "0ed83cf", "i": 3, "of": 3}
+{"ts": "2026-04-20T23:07:10Z", "stage": "atomize", "event": "variant_detected", "name": "version_max_guard_0ed83cf_1", "i": 3, "of": 3, "injection": "patch"}
+{"ts": "2026-04-20T23:07:20Z", "stage": "atomize", "event": "variant_committed", "name": "version_max_guard_0ed83cf_1", "i": 3, "of": 3, "branch": "etna/version_max_guard_0ed83cf_1"}
+{"ts": "2026-04-20T23:07:30Z", "stage": "atomize", "event": "done", "committed": 3, "skipped": 0}

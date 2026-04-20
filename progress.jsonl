@@ -14,3 +14,15 @@
 {"ts": "2026-04-20T23:07:10Z", "stage": "atomize", "event": "variant_detected", "name": "version_max_guard_0ed83cf_1", "i": 3, "of": 3, "injection": "patch"}
 {"ts": "2026-04-20T23:07:20Z", "stage": "atomize", "event": "variant_committed", "name": "version_max_guard_0ed83cf_1", "i": 3, "of": 3, "branch": "etna/version_max_guard_0ed83cf_1"}
 {"ts": "2026-04-20T23:07:30Z", "stage": "atomize", "event": "done", "committed": 3, "skipped": 0}
+{"ts": "2026-04-20T23:10:00Z", "stage": "runner", "event": "start"}
+{"ts": "2026-04-20T23:10:01Z", "stage": "runner", "event": "compiled"}
+{"ts": "2026-04-20T23:10:02Z", "stage": "runner", "event": "framework_passing", "framework": "etna", "property": "All"}
+{"ts": "2026-04-20T23:10:03Z", "stage": "runner", "event": "framework_passing", "framework": "proptest", "property": "All"}
+{"ts": "2026-04-20T23:10:04Z", "stage": "runner", "event": "framework_passing", "framework": "quickcheck", "property": "All"}
+{"ts": "2026-04-20T23:10:05Z", "stage": "runner", "event": "framework_passing", "framework": "crabcheck", "property": "All"}
+{"ts": "2026-04-20T23:10:06Z", "stage": "runner", "event": "framework_passing", "framework": "hegel", "property": "All"}
+{"ts": "2026-04-20T23:10:07Z", "stage": "runner", "event": "done"}
+{"ts": "2026-04-20T23:15:00Z", "stage": "document", "event": "start"}
+{"ts": "2026-04-20T23:15:10Z", "stage": "document", "event": "bugs_written", "variants": 3}
+{"ts": "2026-04-20T23:15:20Z", "stage": "document", "event": "tasks_written", "tasks": 12}
+{"ts": "2026-04-20T23:15:30Z", "stage": "document", "event": "done"}

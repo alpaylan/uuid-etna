@@ -31,3 +31,5 @@ tags
 /target/
 Cargo.lock
 
+
+.hegel/

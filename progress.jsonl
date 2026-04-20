@@ -26,3 +26,13 @@
 {"ts": "2026-04-20T23:15:10Z", "stage": "document", "event": "bugs_written", "variants": 3}
 {"ts": "2026-04-20T23:15:20Z", "stage": "document", "event": "tasks_written", "tasks": 12}
 {"ts": "2026-04-20T23:15:30Z", "stage": "document", "event": "done"}
+{"ts": "2026-04-20T23:30:00Z", "stage": "validate", "event": "start"}
+{"ts": "2026-04-20T23:30:10Z", "stage": "validate", "event": "check_passed", "check": "1. base builds and tests"}
+{"ts": "2026-04-20T23:30:11Z", "stage": "validate", "event": "check_passed", "check": "2. etna.toml <-> source consistency"}
+{"ts": "2026-04-20T23:30:12Z", "stage": "validate", "event": "check_passed", "check": "3. per-variant detection"}
+{"ts": "2026-04-20T23:30:13Z", "stage": "validate", "event": "check_passed", "check": "4. etna binary end-to-end"}
+{"ts": "2026-04-20T23:30:14Z", "stage": "validate", "event": "check_passed", "check": "5. docs <-> source consistency"}
+{"ts": "2026-04-20T23:30:15Z", "stage": "validate", "event": "check_passed", "check": "6. commits share same base"}
+{"ts": "2026-04-20T23:30:16Z", "stage": "validate", "event": "check_passed", "check": "7. no placeholder state"}
+{"ts": "2026-04-20T23:30:17Z", "stage": "validate", "event": "check_passed", "check": "7a. adapter bodies reference their framework"}
+{"ts": "2026-04-20T23:30:18Z", "stage": "validate", "event": "all_checks_passed"}

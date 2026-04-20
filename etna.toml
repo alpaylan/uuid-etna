@@ -1,0 +1,50 @@
+[workload]
+name = "uuid"
+crate = "uuid"
+language = "rust"
+description = """
+ETNA workload for the Rust `uuid` crate. Each variant re-introduces one
+historical bug-fix into a fresh patched branch and pairs it with a
+framework-neutral property, four PBT adapters, and a deterministic
+witness test.
+"""
+
+[runner]
+bin = "etna"
+cargo_features = ["v7"]
+properties = [
+    "FromToFieldsLeRoundtrip",
+    "V7EncodeByteLayout",
+    "VersionMaxRequiresAllOnes",
+]
+tools = ["etna", "proptest", "quickcheck", "crabcheck", "hegel"]
+
+[[variant]]
+name = "to_fields_le_byte_swap_0a096d4_1"
+property = "from_to_fields_le_roundtrip"
+injection = "patch"
+patch = "patches/to_fields_le_byte_swap_0a096d4_1.patch"
+source_commit = "0a096d481a8f4635a6ec3069b5e38e1ba4be1a37"
+witnesses = ["witness_from_to_fields_le_roundtrip_case_byte_mismatch"]
+frameworks = ["proptest", "quickcheck", "crabcheck", "hegel"]
+files = ["src/lib.rs"]
+
+[[variant]]
+name = "v7_random_bytes_order_3af4733_1"
+property = "v7_encode_byte_layout"
+injection = "patch"
+patch = "patches/v7_random_bytes_order_3af4733_1.patch"
+source_commit = "3af4733"
+witnesses = ["witness_v7_encode_byte_layout_case_byte_swap"]
+frameworks = ["proptest", "quickcheck", "crabcheck", "hegel"]
+files = ["src/timestamp.rs"]
+
+[[variant]]
+name = "version_max_guard_0ed83cf_1"
+property = "version_max_requires_all_ones"
+injection = "patch"
+patch = "patches/version_max_guard_0ed83cf_1.patch"
+source_commit = "0ed83cf"
+witnesses = ["witness_version_max_requires_all_ones_case_version_nibble_only"]
+frameworks = ["proptest", "quickcheck", "crabcheck", "hegel"]
+files = ["src/lib.rs"]

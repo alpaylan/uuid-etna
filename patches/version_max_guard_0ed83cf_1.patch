@@ -1,0 +1,17 @@
+Re-introduce the unguarded `Version::Max` match arm bug fixed in 0ed83cf.
+Mutation: in `Uuid::get_version`, drop the `if self.is_max()` guard on
+the `0xf` arm so any UUID whose version nibble is 0xF is reported as
+`Version::Max`, even if it isn't the all-ones sentinel.
+Applying the patch installs the bug (fixed → buggy direction).
+
+--- a/src/lib.rs
++++ b/src/lib.rs
+@@ -591,7 +591,7 @@ impl Uuid {
+             6 => Some(Version::SortMac),
+             7 => Some(Version::SortRand),
+             8 => Some(Version::Custom),
+-            0xf if self.is_max() => Some(Version::Max),
++            0xf => Some(Version::Max),
+             _ => None,
+         }
+     }

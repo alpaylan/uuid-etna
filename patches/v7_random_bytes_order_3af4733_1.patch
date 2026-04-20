@@ -1,0 +1,20 @@
+Re-introduce the v7 `counter_random_bytes` byte-order bug fixed in 3af4733.
+Mutation: in `encode_unix_timestamp_millis`, swap `counter_random_bytes[0]`
+and `counter_random_bytes[1]` when packing `counter_random_version`. This
+puts the wrong byte into output byte 7 (and the wrong low-nibble into
+byte 6) so RFC 9562 v7 layout no longer holds.
+Applying the patch installs the bug (fixed → buggy direction).
+
+--- a/src/timestamp.rs
++++ b/src/timestamp.rs
+@@ -315,8 +315,8 @@ pub(crate) const fn encode_unix_timestamp_millis(
+     let millis_high = ((millis >> 16) & 0xFFFF_FFFF) as u32;
+     let millis_low = (millis & 0xFFFF) as u16;
+
+-    let counter_random_version = (counter_random_bytes[1] as u16
+-        | ((counter_random_bytes[0] as u16) << 8) & 0x0FFF)
++    let counter_random_version = (counter_random_bytes[0] as u16
++        | ((counter_random_bytes[1] as u16) << 8) & 0x0FFF)
+         | (0x7 << 12);
+
+     let mut d4 = [0; 8];

@@ -203,6 +203,34 @@ version = "1.0.52"
 [dev-dependencies.rustversion]
 version = "1"
 
+# ETNA framework dependencies — linked by src/bin/etna.rs.
+# Kept as regular deps (not dev-deps) so the bin target can reach them.
+[dependencies.proptest]
+version = "1.11.0"
+
+[dependencies.quickcheck_etna]
+path = "/Users/akeles/Programming/projects/PbtBenchmark/quickcheck"
+package = "quickcheck"
+features = ["etna"]
+
+[dependencies.crabcheck]
+path = "/Users/akeles/Programming/projects/PbtBenchmark/crabcheck"
+
+[dependencies.hegeltest]
+version = "0.3.7"
+
+# Renamed to avoid colliding with the private `rand 0.10` dep the crate
+# pulls in for `fast-rng`. crabcheck's Arbitrary requires `rand::Rng`; here
+# we reach it through `rand_etna::Rng`.
+[dependencies.rand_etna]
+package = "rand"
+version = "0.9"
+
+[[bin]]
+name = "etna"
+path = "src/bin/etna.rs"
+required-features = ["v7"]
+
 [workspace]
 members = [
     "rng",

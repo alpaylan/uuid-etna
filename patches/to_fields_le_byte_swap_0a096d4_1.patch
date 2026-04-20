@@ -1,0 +1,16 @@
+Re-introduce the `to_fields_le` byte-swap bug fixed in 0a096d4.
+Mutation: in the d2 low-byte calculation, replace `as_bytes()[4]` with
+`as_bytes()[5]` so the two halves of `d2` are both sourced from byte 5.
+Applying the patch installs the bug (fixed → buggy direction).
+
+--- a/src/lib.rs
++++ b/src/lib.rs
+@@ -688,7 +688,7 @@ impl Uuid {
+             | (self.as_bytes()[2] as u32) << 16
+             | (self.as_bytes()[3] as u32) << 24;
+
+-        let d2 = (self.as_bytes()[4] as u16) | (self.as_bytes()[5] as u16) << 8;
++        let d2 = (self.as_bytes()[5] as u16) | (self.as_bytes()[5] as u16) << 8;
+
+         let d3 = (self.as_bytes()[6] as u16) | (self.as_bytes()[7] as u16) << 8;
+

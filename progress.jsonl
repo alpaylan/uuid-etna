@@ -1,0 +1,6 @@
+{"ts": "2026-04-20T22:12:50Z", "stage": "discover", "event": "start"}
+{"ts": "2026-04-20T22:16:46Z", "stage": "discover", "event": "candidate", "hash": "0a096d4", "subject": "to_fields_le byte swap"}
+{"ts": "2026-04-20T22:16:46Z", "stage": "discover", "event": "candidate", "hash": "3af4733", "subject": "v7 encode random byte order"}
+{"ts": "2026-04-20T22:16:46Z", "stage": "discover", "event": "candidate", "hash": "0ed83cf", "subject": "version Max guard on get_version"}
+{"ts": "2026-04-20T22:16:46Z", "stage": "discover", "event": "done", "commits_scanned": 1778, "fix_commits": 3}
+{"ts": "2026-04-20T23:00:00Z", "stage": "atomize", "event": "start", "total_candidates": 3}

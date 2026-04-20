@@ -273,6 +273,9 @@ mod sha1;
 
 mod external;
 
+#[cfg(feature = "v7")]
+pub mod etna;
+
 #[doc(hidden)]
 pub mod __macro_support {
     pub use crate::std::result::Result::{Err, Ok};

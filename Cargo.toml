@@ -209,12 +209,14 @@ version = "1"
 version = "1.11.0"
 
 [dependencies.quickcheck_etna]
-path = "/Users/akeles/Programming/projects/PbtBenchmark/quickcheck"
+git = "https://github.com/alpaylan/quickcheck.git"
+branch = "master"
 package = "quickcheck"
 features = ["etna"]
 
 [dependencies.crabcheck]
-path = "/Users/akeles/Programming/projects/PbtBenchmark/crabcheck"
+git = "https://github.com/alpaylan/crabcheck.git"
+branch = "main"
 
 [dependencies.hegeltest]
 version = "0.3.7"

@@ -209,14 +209,13 @@ version = "1"
 version = "1.11.0"
 
 [dependencies.quickcheck_etna]
-git = "https://github.com/alpaylan/quickcheck.git"
-branch = "master"
+path = "/Users/akeles/Programming/projects/PbtBenchmark/quickcheck"
 package = "quickcheck"
 features = ["etna"]
 
 [dependencies.crabcheck]
-git = "https://github.com/alpaylan/crabcheck.git"
-branch = "main"
+path = "/Users/akeles/Programming/projects/PbtBenchmark/crabcheck"
+features = ["profiling"]
 
 [dependencies.hegeltest]
 version = "0.3.7"
@@ -231,6 +230,11 @@ version = "0.9"
 [[bin]]
 name = "etna"
 path = "src/bin/etna.rs"
+required-features = ["v7"]
+
+[[bin]]
+name = "etna-faultloc"
+path = "src/bin/etna-faultloc.rs"
 required-features = ["v7"]
 
 [workspace]
